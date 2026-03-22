@@ -26,7 +26,7 @@ Currently, I am expanding my career in **data analytics**, building dashboards, 
 ---
 
 ## 🔹 Connect with Me
-🌐 [LinkedIn](https://www.linkedin.com/in/yourprofile)  
+🌐 [LinkedIn](https://www.linkedin.com/in/biancatortore/)  
 📩 Email: bianca.tortore@hotmail.com  
 
 ---
