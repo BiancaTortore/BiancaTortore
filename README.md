@@ -1,41 +1,30 @@
-# 👋 Hi, I'm Bianca Tortore  
+# Hi, I'm Bianca 👋
 
-🎓 **Bachelor’s in Marine Transport** | ⚓ Merchant Marine Officer  
-📊 **Aspiring Data Analyst** specializing in **SQL, Power BI, Tableau, and Excel**  
-🌍 Based in **Berlin, Germany** | 🇪🇸 Spanish | 🇬🇧 English | 🇮🇹 Italian | 🇩🇪 Learning German (A2)  
-💼 Open to opportunities in **Data Analytics, Business Intelligence, and Supply Chain**  
+I build AI workflows and small tools that people use in real operations.
+Deck officer in the merchant marine, moving ashore in Berlin to work on automation and AI.
 
----
+## What I'm building
 
-## 🔹 About Me
-I bring a unique mix of **logistics & transport expertise** and **data analytics skills**.  
-My background in maritime transport and international operations taught me **discipline, attention to detail, and problem-solving in dynamic environments**.  
+- **n8n + Claude feedback workflow**: parses incoming emails, classifies and summarises them, logs them to Google Sheets and alerts a person when something looks like a bug. Code handles the fixed fields; only free text goes to the model; unclear outputs go to human review.
+- **[English on Board](https://github.com/BiancaTortore/EnglishOnBoard)**: Maritime English app for Spanish-speaking officers. Installable PWA, offline, user accounts, Paddle payments, ElevenLabs audio. Live with its first paying users.
+- **CertWatch**: reads STCW certificates from a scan and tracks expiry dates. Data stays on the phone.
+- **BlackLog**: offline notebook app for deck officers, rebuilt from scratch after user feedback.
+- **Crew onboarding**: QR tool built from a real muster list, approved and running on board.
 
-Currently, I am expanding my career in **data analytics**, building dashboards, and working with datasets to generate insights that support decision-making.  
+All under [ChartroomLab](https://chartroomlab.com).
 
----
+## Tools
 
-## 🔹 Skills
-- **Data Analysis & BI**: Power BI, Tableau, Excel  
-- **Databases**: SQL (queries, joins, aggregations, KPIs)  
-- **Data Cleaning & Modeling**: Power Query, Excel, basic ETL  
-- **Logistics & Operations**: Supply Chain, Transport Management  
-- **Languages**: Spanish (native), English (fluent), Italian (intermediate), German (A2)  
+n8n · Claude · REST APIs · JSON · JavaScript · Python (basic) · SQL · GitHub · Cloudflare Workers · Google Workspace · Power BI
 
+## Earlier work
 
----
+Data analysis projects with SQL, Power BI and Tableau (see repositories).
 
-## 🔹 Connect with Me
-🌐 [LinkedIn](https://www.linkedin.com/in/biancatortore/)  
-📩 Email: bianca.tortore@hotmail.com  
+## Contact
 
----
+[LinkedIn](https://www.linkedin.com/in/biancatortore) · bianca.tortore@hotmail.com
 
-## 🎵 Beyond Data
-Outside of analytics, I’m passionate about **music**.  
-I enjoy composing **indie songs** (inspired by *The Strokes, Arctic Monkeys and Wet Leg*), singing and playing **bass**.  
-I’m also looking forward to connecting with other musicians in Berlin! 🎸  
+English (fluent) · Spanish (native) · Italian (intermediate) · German (A1)
 
----
-
-✨ *Always curious, always learning — bringing data, logistics, and creativity together to create impact.*  
+Off the clock I write indie songs and play bass 🎸
